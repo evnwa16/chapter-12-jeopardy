@@ -2,7 +2,7 @@
 **Health Care Systems and Health Policy** · 4 categories × 5 clues (100–500) + Final Jeopardy
 
 **How scoring works**
-- Each clue has a 15-second timer. Right answer: the team gains the points. Wrong answer: the team loses the points, and another team may try.
+- Each clue has a 15-second timer. Right answer: the team gains the points. Wrong answer: the team loses the points, and **one** other team may try. If that team also misses, the correct answer is shown (no third team).
 - **Daily Double:** hidden on a random tile (never a 100). Only the team that picked it plays. They can wager up to their score, or up to 500 if their score is lower.
 - **Final Jeopardy:** each team secretly wagers up to its score, then writes its answer. Right adds the wager, wrong subtracts it.
 
