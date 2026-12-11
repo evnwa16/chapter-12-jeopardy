@@ -26,7 +26,7 @@
 **400** — As of 2022, about how many people in the U.S. had no public or private health insurance?
 ✅ **About 26 million** (Slide 15)
 
-**500** — Name two reasons people in the U.S. may be uninsured.
+**500** — Which are two reasons people in the U.S. may be uninsured?
 ✅ **Income too high to qualify for government programs, or too low to afford private insurance premiums** (Slide 15)
 *Also accept:* Some believe health insurance is unnecessary.
 
@@ -47,22 +47,22 @@
 **400** — The first form of private health insurance began in what year?
 ✅ **1929** (Slide 9)
 
-**500** — Before 2004, what was a limitation of private managed care plans?
-✅ **Physicians could deny medical services to patients, which could maximize their financial incentives** (Slide 13)
+**500** — Before 2004, what ethical concern arose from the financial incentive structure of private managed-care plans?
+✅ **Physicians could financially benefit from denying medical services to patients** (Slide 13)
 
 ---
 
 ## Patients & Providers
 
-**100** — Name an example of medical malpractice and questionable medical procedures conducted on African Americans that increased their mistrust of the health community.
+**100** — This is an example of medical malpractice and questionable medical procedures conducted on African Americans that increased their mistrust of the health community.
 ✅ **The Tuskegee Experiment** (Slide 29)
 
-**200** — Name two reasons a patient would be less likely to follow medical advice.
-✅ **Being less involved in the consultation process, and getting inadequate information** (Slide 26)
-*Also accept:* Perceived lack of support from the physician; misunderstanding health and treatment options.
-
-**300** — In a study of patients discharged from the emergency room, what percentage did not understand their instructions?
+**200** — In a study (Health and Hospital Network, 2008) of patients discharged from the emergency room, what percentage did not understand their instructions?
 ✅ **78%** (Slide 28)
+
+**300** — What are the reasons a patient would be less likely to follow medical advice?
+✅ **Being less involved in the consultation process, and getting inadequate information** (Slide 26)
+*Also accept:* Also: perceived lack of support from the physician; misunderstanding health and treatment options.
 
 **400** — What are the four critical factors that maximize patient comfort and make cardiac patients more likely to follow their medical regimen?
 ✅ **Trust, belief in the need for the procedure, full and clear information, and consistent recommendations** (Slide 25)
@@ -80,13 +80,12 @@
 **200** — What is the most expensive type of health insurance plan that allows patients to choose their own medical providers?
 ✅ **Traditional indemnity insurance** (Slide 10)
 
-**300** — Name two changes the Affordable Care Act made.
-✅ **People cannot be denied coverage for pre-existing conditions, and young adults up to age 26 can stay on a parent’s plan** (Slide 19)
-*Also accept:* Health Insurance Marketplace ("exchanges") to shop for plans; Medicaid expansion in states that accept it (slide 20).
+**300** — Under the Affordable Care Act, what medical factor can health insurance companies no longer use as a reason to deny coverage?
+✅ **Pre-existing medical conditions** (Slide 19)
 
-**400** — Preventive care is a shared responsibility. Name one responsible party and an example of its role.
-✅ **Managed-care plans: pay for and require annual wellness visits** (Slide 34)
-*Also accept:* Individual: control diet, smoking, exercise · Managed-care plans: educate members, run preventive care campaigns · Health policy: mandate standard preventive care, don't rely on voluntary efforts.
+**400** — What is the primary responsibility of managed-care plans in promoting preventive health care?
+✅ **Covering and requiring annual wellness visits** (Slide 34)
+*Also accept:* Educating members on healthy behaviors; running preventive care campaigns.
 
 **500** — Name three problems associated with employer-sponsored health insurance before the Affordable Care Act.
 ✅ **Employers weren't required to offer insurance, premiums were too expensive for some small businesses, and eligibility requirements could limit employees' access** (Slide 17)
